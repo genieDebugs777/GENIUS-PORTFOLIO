@@ -1,0 +1,7 @@
+/* Additive contact-form enhancements — preserves the public redesign. */
+.gx-contact-form button:disabled {opacity:.62;cursor:not-allowed;transform:none;}
+.gx-turnstile {min-height:70px;margin:10px 0 20px;}
+.gx-form-setup {font:400 13px/1.6 var(--gx-sans);color:#97583d;margin:12px 0 18px;}
+.gx-form-honeypot {position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;}
+.gx-feedback-error {color:#9b503e;}
+.gx-feedback-success {color:#315d43;}

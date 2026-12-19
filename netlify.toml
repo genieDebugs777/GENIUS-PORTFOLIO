@@ -1,0 +1,23 @@
+# GENIUS. / Netlify configuration
+# Place this file in the Vite frontend directory, beside package.json.
+# If the Git repository root is the parent GENIUS-PORTFOLIO directory,
+# set the Netlify Base directory to "frontend" in the UI.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+# React Router uses client-side history routes. Keep static asset handling intact.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Safe baseline headers (do not mistake these for admin authentication).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    X-Frame-Options = "DENY"

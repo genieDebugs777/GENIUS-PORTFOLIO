@@ -1,0 +1,23 @@
+/* Project GENIUS. / Private Studio CMS — additions only. */
+.ga-cms-content { padding-top:42px; }
+.ga-cms-workspace { display:grid;grid-template-columns:minmax(245px, .72fr) minmax(0,1.6fr);gap:20px;align-items:start; }
+.ga-cms-list,.ga-cms-editor { background:#fffefa;border:1px solid #e3e5dd;border-radius:14px;box-shadow:0 9px 28px #26372909;min-width:0; }
+.ga-cms-list { position:sticky;top:25px;overflow:hidden; }
+.ga-cms-list-head { padding:26px 24px 15px;display:flex;align-items:center;justify-content:space-between;gap:10px; }
+.ga-cms-list h2,.ga-cms-editor h2{font:normal 29px/1.2 Georgia,serif;letter-spacing:-.04em;margin:10px 0 0;color:#273329;}
+.ga-cms-new{background:#273f31;color:#f8f7ed;border:0;border-radius:7px;font-size:12px;padding:11px 15px;cursor:pointer;white-space:nowrap;}
+.ga-cms-new:hover,.ga-cms-save:hover{background:#385a42;}
+.ga-cms-search { margin:5px 24px 18px;width:calc(100% - 48px);background:#f5f6ef;border:1px solid #dce2d8;border-radius:7px;padding:12px;font:13px/1.4 ui-sans-serif,system-ui,sans-serif;outline-offset:2px;color:#273329; }
+.ga-cms-items{max-height:650px;overflow:auto;padding:0 12px 16px;}
+.ga-cms-item{border:1px solid transparent;border-radius:9px;background:transparent;text-align:left;width:100%;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:14px 12px;color:#314133;cursor:pointer;}
+.ga-cms-item:hover{background:#f0f3eb}.ga-cms-item-active{background:#e7eee5!important;border-color:#c5d4c2;}
+.ga-cms-item strong{font-size:13px;display:block;margin-bottom:5px}.ga-cms-item small{font-size:11px;color:#879587;display:block;line-height:1.5}.ga-cms-status{font-size:9px;text-transform:uppercase;letter-spacing:.05em;font-style:normal;white-space:nowrap;color:#8d9a8b}.ga-cms-published{color:#5d8460}.ga-cms-archived{color:#b48262}
+.ga-cms-editor-head{padding:29px 32px 23px;border-bottom:1px solid #e5e9df}.ga-cms-editor-head h2{font-size:clamp(30px,3vw,41px)}.ga-cms-editor-head p{margin:9px 0 0;font-size:12px;color:#8b998b;}
+.ga-cms-form{padding:27px 32px;display:grid;gap:20px}.ga-cms-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.ga-cms-field{display:grid;gap:8px;min-width:0}.ga-cms-field>span{font:650 11px/1.4 ui-sans-serif,system-ui,sans-serif;color:#536654}
+.ga-cms-field input,.ga-cms-field select,.ga-cms-field textarea{min-width:0;width:100%;background:#fbfcf8;border:1px solid #dce2d8;border-radius:7px;padding:12px 13px;color:#273329;font:13px/1.5 ui-sans-serif,system-ui,sans-serif;resize:vertical;}
+.ga-cms-field input:focus,.ga-cms-field select:focus,.ga-cms-field textarea:focus{outline:2px solid #8cab8c;outline-offset:1px}.ga-cms-field input:disabled,.ga-cms-field textarea:disabled{opacity:.6}
+.ga-cms-checks{display:flex;gap:25px;flex-wrap:wrap}.ga-cms-checks label{display:flex;align-items:center;gap:8px;font-size:12px;color:#4d6251}.ga-cms-checks input{accent-color:#46684d;}
+.ga-cms-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}.ga-cms-save{display:flex;align-items:center;gap:18px;background:#273f31;color:white;border:0;border-radius:7px;padding:14px 19px;font-size:12px;font-weight:650;cursor:pointer}.ga-cms-save:disabled{opacity:.65;cursor:wait}.ga-cms-view{font-size:12px;color:#5c795e;text-decoration:none}.ga-cms-view:hover{text-decoration:underline}
+.ga-cms-hint{font-size:11px;line-height:1.7;color:#829083;margin:0;padding:0 32px 27px}.ga-cms-list>.ga-cms-hint{padding:0 24px 20px}.ga-cms-error,.ga-cms-success{font-size:12px;line-height:1.6;border-radius:7px;padding:13px;margin:0}.ga-cms-error{color:#8d4638;background:#f8eae2}.ga-cms-success{color:#376b48;background:#e9f1e8}
+@media(max-width:1120px){.ga-cms-workspace{grid-template-columns:1fr}.ga-cms-list{position:static}.ga-cms-items{max-height:230px}.ga-cms-item{display:inline-flex;width:calc(50% - 7px);margin:3px}}
+@media(max-width:650px){.ga-cms-two{grid-template-columns:1fr}.ga-cms-form,.ga-cms-editor-head{padding-left:19px;padding-right:19px}.ga-cms-item{width:100%}.ga-cms-workspace{gap:12px}}

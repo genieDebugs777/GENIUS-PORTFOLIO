@@ -1,0 +1,55 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local and production secrets
+.env
+.env.*
+!.env.example
+!.env.production.example
+supabase/functions/.env*
+
+# Dependencies and build output
+node_modules/
+dist/
+
+# Private exports and backups
+*backup*.sql
+*production-import*.sql
+GENIUS-PRIVATE-BACKUPS/
+
+# Local Supabase state
+supabase/.branches/
+supabase/.temp/
+
+# Editor and operating system files
+.idea/
+.DS_Store
+
+# Local working files
+dependency-backup/
+supabase/snippets/
+
+# Local database seed data
+supabase/seed.sql

@@ -1,0 +1,93 @@
+/*
+ * PROJECT GENIUS.
+ * Application-specific component styles.
+ *
+ * Global styling and design tokens
+ * are defined in index.css.
+ */
+
+
+/* GENIUS. — Circular Learning Cycle */
+
+.learning-orbit {
+  position: relative;
+  width: min(100%, 540px);
+  aspect-ratio: 1;
+  isolation: isolate;
+}
+
+.learning-orbit-track {
+  position: absolute;
+  inset: 13%;
+  border: 2px dashed #b8bda9;
+  border-radius: 50%;
+}
+
+.learning-orbit-center {
+  position: absolute;
+  inset: 30%;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e6e7dc;
+  text-align: center;
+  pointer-events: none;
+}
+
+.learning-orbit-rotor {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  transition: transform 750ms cubic-bezier(.22, 1, .36, 1);
+}
+
+.learning-orbit-node {
+  position: absolute;
+  display: flex;
+  width: clamp(70px, 17%, 96px);
+  aspect-ratio: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  border: 2px solid #f7f5f0;
+  border-radius: 50%;
+  background: #d9cdbe;
+  color: #252720;
+  cursor: pointer;
+  box-shadow: 0 3px 12px rgba(37, 39, 32, .08);
+  transition:
+          transform 750ms cubic-bezier(.22, 1, .36, 1),
+          background-color 250ms,
+          color 250ms,
+          box-shadow 250ms;
+}
+
+.learning-orbit-node:hover {
+  background: #b8c0a9;
+}
+
+.learning-orbit-node-active {
+  background: #252720;
+  color: #f7f5f0;
+  box-shadow: 0 5px 20px rgba(37, 39, 32, .18);
+}
+
+.learning-orbit-node-active:hover {
+  background: #252720;
+}
+
+.learning-orbit-node:focus-visible {
+  outline: 3px solid #a66b4b;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .learning-orbit-rotor,
+  .learning-orbit-node {
+    transition: none;
+  }
+}

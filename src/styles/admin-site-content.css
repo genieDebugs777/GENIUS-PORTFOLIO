@@ -1,0 +1,5 @@
+/* GENIUS. Site Content CMS — additive styling only. */
+.ga-site-chapter{border:1px solid #e0e8de;border-radius:9px;padding:19px;display:grid;gap:16px;min-width:0;}
+.ga-site-chapter legend{padding:0 9px;color:#6d8873;letter-spacing:.13em;font-size:10px;font-weight:700;}
+.ga-site-note{font:12px/1.75 ui-sans-serif,system-ui,sans-serif;color:#788777;background:#f2f5ef;border-left:3px solid #96ac92;margin:0;padding:11px 14px;}
+.ga-site-unsaved{font:11px/1.5 ui-sans-serif,system-ui,sans-serif;color:#a16e4f;}

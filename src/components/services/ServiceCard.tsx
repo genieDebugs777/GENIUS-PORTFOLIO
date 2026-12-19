@@ -1,0 +1,2 @@
+import type { Service } from '../../data/services'
+export default function ServiceCard({service}:{service:Service}){return <article className="gx-service-card"><div className="gx-service-top"><span>SERVICE / {service.number}</span><span>↗</span></div><h3>{service.title}</h3><em>{service.subtitle}</em><p>{service.description}</p><span className="gx-eyebrow">WHAT I CAN HELP WITH</span><ul>{service.examples.map(s=><li key={s}>↗ {s}</li>)}</ul><div className="gx-tech-list">{service.technologies.map(t=><span key={t}>{t}</span>)}</div></article>}
