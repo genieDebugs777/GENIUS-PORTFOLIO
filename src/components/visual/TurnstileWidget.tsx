@@ -6,7 +6,7 @@ interface TurnstileApi {
     theme?: 'light' | 'dark' | 'auto'
     callback: (token: string) => void
     'expired-callback': () => void
-    'error-callback': () => void
+    'error-callback': (code: string) => void
   }) => string
   remove: (widgetId: string) => void
   reset: (widgetId: string) => void
@@ -43,7 +43,10 @@ export default function TurnstileWidget({ siteKey, onToken, resetSignal }: Props
         theme: 'light',
         callback: token => callback.current(token),
         'expired-callback': () => callback.current(''),
-        'error-callback': () => callback.current(''),
+        'error-callback': (code: string) => {
+          console.error('[GENIUS Turnstile] Verification error code:', code)
+          callback.current('')
+        },
       })
     }
 
