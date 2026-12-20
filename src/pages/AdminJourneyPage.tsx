@@ -133,7 +133,7 @@ export default function AdminJourneyPage() {
       </nav>
       <div className="ga-sidebar-section-label ga-sidebar-section-label-second">EXTERNAL</div>
       <Link className="ga-side-link" to="/" target="_blank" rel="noopener noreferrer"><AdminIcon name="globe" size={19}/> Public website <AdminIcon name="arrowUpRight" size={16} className="ga-side-trail"/></Link>
-      <div className="ga-sidebar-bottom"><div className="ga-sidebar-system"><span className="ga-status-dot"/> LOCAL DEVELOPMENT <span>v0.4</span></div><button className="ga-side-signout" type="button" onClick={() => void signOut()}><AdminIcon name="logout" size={19}/> Sign out <AdminIcon name="arrow" size={17}/></button></div>
+      <div className="ga-sidebar-bottom"><div className="ga-sidebar-system"><span className="ga-status-dot"/> {import.meta.env.PROD ? 'PRODUCTION WORKSPACE' : 'LOCAL DEVELOPMENT'} <span>v0.4</span></div><button className="ga-side-signout" type="button" onClick={() => void signOut()}><AdminIcon name="logout" size={19}/> Sign out <AdminIcon name="arrow" size={17}/></button></div>
     </aside>
     {menuOpen && <button type="button" className="ga-side-backdrop" aria-label="Close navigation" onClick={() => setMenuOpen(false)}/>}
     <div className="ga-dashboard-main">
